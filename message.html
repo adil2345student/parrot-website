@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quick Message - Islamabad Parrot World</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="header">
+    <h1>Quick Message</h1>
+    <p>Send your details directly on WhatsApp.</p>
+  </div>
+
+  <main class="quick-form-page">
+    <div class="quick-form-card">
+      <h2>Send Your Request</h2>
+      <form id="quickMessageForm">
+        <label for="userName">Name</label>
+        <input id="userName" name="userName" type="text" placeholder="Your full name" required>
+
+        <label for="address">Address</label>
+        <input id="address" name="address" type="text" placeholder="Your address" required>
+
+        <label for="city">City</label>
+        <input id="city" name="city" type="text" placeholder="City" required>
+
+        <label for="contactNumber">Contact Number</label>
+        <input id="contactNumber" name="contactNumber" type="tel" placeholder="03xx-xxxxxxx" required>
+
+        <label for="note">Message</label>
+        <textarea id="note" name="note" rows="4" placeholder="Type your request or questions"></textarea>
+
+        <button type="submit" class="submit-btn">
+          <i class="fab fa-whatsapp"></i> Submit to WhatsApp
+        </button>
+      </form>
+      <a class="back-link" href="index.html">Back to Home</a>
+    </div>
+  </main>
+
+  <script src="message.js"></script>
+</body>
+</html>

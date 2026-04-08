@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Parrot Store</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- WhatsApp Icon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Header -->
+<div class="header">
+  <h1>🦜 Islamabad Parrot World</h1>
+  <p>Buy your favorite parrots at the best prices!</p>
+</div>
+
+<!-- Loader -->
+<div id="loader" class="loader"></div>
+<button onclick="adminLogin()" class="admin-btn" aria-label="Admin login">
+  <i class="fas fa-user-shield"></i>
+</button>
+<!-- Add Button -->
+<button id="addBtn" class="add-btn" onclick="showForm()" style="display:none;">+</button>
+
+<!-- Form -->
+<div id="formBox" class="form-box">
+  <input id="name" placeholder="Parrot Name">
+  <input id="price" placeholder="Price">
+  <input id="image" placeholder="Image URL">
+  <button onclick="addParrot()">Save</button>
+</div>
+
+<!-- Listings -->
+<div class="container" id="parrotList"></div>
+
+<!-- Contact Us Section -->
+<section class="contact-section">
+  <h2>Contact Us</h2>
+  <div class="contact-grid">
+    <div class="social-links">
+      <a href="https://www.tiktok.com/@m.adil_awan" target="_blank">
+        <i class="fab fa-tiktok"></i> TikTok
+      </a>
+      <a href="https://www.facebook.com/Islamabad parrot world" target="_blank">
+        <i class="fab fa-facebook"></i> Facebook
+      </a>
+      <a href="https://wa.me/923435097981" target="_blank">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+      </a>
+      <a href="message.html" class="quick-message-link">
+        <i class="fas fa-paper-plane"></i> Quick Message
+      </a>
+    </div>
+    <div class="important-note">
+      <h3>Important Note</h3>
+      <ul class="important-list">
+        <li>We give home delivery in Islamabad and Rawalpindi.</li>
+        <li>We give cargo service in other cities of Pakistan.</li>
+        <li>We deal all types of parrots on demand.</li>
+        <li>Must visit our other social media platforms.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
